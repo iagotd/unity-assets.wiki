@@ -1,3 +1,3 @@
 Gravity and planetary assets.
 
-![](https://github.com/iagotd/unity-assets/issues/1#issuecomment-585728118)
+![](https://user-images.githubusercontent.com/26964400/74434680-2ce2a080-4e63-11ea-8c9c-1578b976481a.png)
